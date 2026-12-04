@@ -6,7 +6,6 @@ The paper's claim: train a network, remove its smallest weights and reset the re
 
 We used [open_lth](https://github.com/facebookresearch/open_lth), the framework written by the paper's first author, with the paper's hyperparameters and 5 seeds per network. Everything ran on a free Google Colab T4 GPU (430 trainings, about 35 GPU hours).
 
-**Authors:** Aziz Kaan Kunter, Yiğit Yıldırım, Baran Şan
 
 ## Main results
 
